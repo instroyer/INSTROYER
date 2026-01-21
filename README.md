@@ -1,16 +1,77 @@
-## Hi there 👋
+<h1 align="center">Yash Javiya (YJ)</h1>
+<h3 align="center">Offensive Security | VAPT | CTF | Red Team Tooling</h3>
 
-<!--
-**instroyer/INSTROYER** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <i>Break • Exploit • Automate • Repeat</i>
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=3000&pause=1000&color=FF3C3C&center=true&vCenter=true&width=520&lines=Offensive+Security+Practitioner;VAPT+%7C+CTF+%7C+Red+Team+Tooling;Builder+of+VAJRA+Platform" />
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 👋 About Me
+
+I am an **offensive security practitioner** focused on breaking systems, understanding real-world attack paths, and building tooling to automate red-team workflows.
+
+My work revolves around **VAPT, exploitation, post-exploitation, and adversary simulation**, with a strong emphasis on methodology over tools.
+
+---
+
+## 🧠 Core Focus Areas
+
+* Web & Network Penetration Testing
+* Linux & Windows Privilege Escalation
+* Post-Exploitation & Lateral Movement
+* Buffer Overflow & Memory Exploitation
+* Red Team Tradecraft & OPSEC
+
+---
+
+## 🧰 Toolset
+
+```text
+Recon        : Nmap, Naabu, Subfinder, Amass
+Web Testing  : Burp Suite, SQLmap, Nikto
+Exploitation: Metasploit, Manual Exploitation
+Scripting   : Python, Bash
+OS          : Linux
+```
+
+---
+
+## ⚔️ VAJRA – Offensive Security Platform
+
+**VAJRA** is my flagship offensive security project.
+
+A modular red-team–oriented platform designed to streamline:
+
+* Reconnaissance workflows
+* Exploitation chains
+* Automation of repetitive offensive tasks
+* Operator-focused usability
+
+🔗 **Repository:** [https://github.com/instroyer/VAJRA---Offensive-Security-Platform](https://github.com/instroyer/VAJRA---Offensive-Security-Platform)
+
+---
+
+## 📌 Featured Philosophy
+
+```text
+Offensive security is not about running tools.
+It is about thinking like an attacker.
+```
+
+---
+
+## 🌐 Connect
+
+* GitHub   : [https://github.com/instroyer](https://github.com/instroyer)
+* LinkedIn : [https://www.linkedin.com/in/yash--javiya/](https://www.linkedin.com/in/yash--javiya/)
+
+---
+
+<p align="center">
+  <sub>VAJRA • Offensive Security • Red Team Mindset</sub>
+</p>
