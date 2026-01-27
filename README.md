@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=3000&pause=1000&color=FF3C3C&center=true&vCenter=true&width=520&lines=Offensive+Security+Practitioner;VAPT+%7C+CTF+%7C+Red+Team+Tooling;Builder+of+VAJRA+Platform" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=3000&pause=1000&color=FF3C3C&center=true&vCenter=true&width=520&lines=Offensive+Security+Practitioner;VAPT+%7C+CTF+%7C+Red+Team+Tooling;Builder+of+VAJRA+%26+KESTREL" />
 </p>
 
 ---
@@ -32,20 +32,22 @@ My work revolves around **VAPT, exploitation, post-exploitation, and adversary s
 ## 🧰 Toolset
 
 ```text
-Recon        : Nmap, Naabu, Subfinder, Amass
-Web Testing  : Burp Suite, SQLmap, Nikto
-Exploitation: Metasploit, Manual Exploitation
-Scripting   : Python, Bash
-OS          : Linux
+Recon        : Nmap, Naabu, Subfinder, Amass, chaos, Shodan
+Web Testing  : Burp Suite, SQLmap, Nikto, Nessus, Nuclei
+Exploitation : Metasploit, Manual Exploitation
+Post-Exploitation | Privilege Escalation | Lateral Movement
+
+Scripting    : Python, Bash
+OS           : Linux, Windows
 ```
 
 ---
 
-## ⚔️ VAJRA – Offensive Security Platform
+## 🚀 Projects
 
-**VAJRA** is my flagship offensive security project.
+### VAJRA – Offensive Security Platform
 
-A modular red-team–oriented platform designed to streamline:
+**VAJRA** is my flagship offensive security project. A modular red-team–oriented platform designed to streamline:
 
 * Reconnaissance workflows
 * Exploitation chains
@@ -53,6 +55,16 @@ A modular red-team–oriented platform designed to streamline:
 * Operator-focused usability
 
 🔗 **Repository:** [https://github.com/instroyer/VAJRA---Offensive-Security-Platform](https://github.com/instroyer/VAJRA---Offensive-Security-Platform)
+
+### KESTREL – Multi-layered Reconnaissance Tool
+
+**KESTREL** is a modular CLI-based reconnaissance framework designed to orchestrate multi-stage intelligence gathering:
+
+* **Automated Pipeline**: Whois → Subdomains → Live Probing → Port Scanning
+* **Interactive Control**: Runtime interception to skip/quit modules dynamically
+* **Reporting**: Professional HTML reports with visual evidence
+
+🔗 **Repository:** [https://github.com/instroyer/KESTREL](https://github.com/instroyer/KESTREL)
 
 ---
 
@@ -69,6 +81,7 @@ It is about thinking like an attacker.
 
 * GitHub   : [https://github.com/instroyer](https://github.com/instroyer)
 * LinkedIn : [https://www.linkedin.com/in/yash--javiya/](https://www.linkedin.com/in/yash--javiya/)
+* Ko-fi    : [https://ko-fi.com/yashjaviya](https://ko-fi.com/yashjaviya)
 
 ---
 
